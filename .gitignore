@@ -1,0 +1,16 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+
+# Visual Studio
+.vs/
+
+# Angular
+node_modules/
+dist/
+.angular/
