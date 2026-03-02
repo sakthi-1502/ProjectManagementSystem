@@ -1,0 +1,25 @@
+<div class="container">
+  <h2>Projects</h2>
+
+  <table width="100%" cellpadding="8">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+        <th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let project of projects">
+        <td>{{ project.name }}</td>
+        <td>{{ project.description }}</td>
+        <td>{{ project.status }}</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <br>
+
+  <button (click)="prevPage()">Previous</button>
+  <button (click)="nextPage()">Next</button>
+</div>
